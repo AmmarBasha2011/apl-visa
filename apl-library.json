@@ -1,0 +1,20 @@
+{
+  "name": "visa",
+  "package": "visa",
+  "version": "1.0.0",
+  "title": "مكتبة visa للغة APL",
+  "description": "مكتبة visa للغة APL. كلمات عربية للغة APL تلف حزمة visa.",
+  "entry": "visa_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "visa"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "visa"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-visa"
+}
